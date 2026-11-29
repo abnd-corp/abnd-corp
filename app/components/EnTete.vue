@@ -14,8 +14,7 @@ const liens = [
   <header class="entete">
     <div class="conteneur entete__barre">
       <NuxtLink to="/" class="entete__marque">
-        <AbLogo :taille="32" />
-        <span>Abnd-corp</span>
+        <AbLogo :hauteur="34" />
       </NuxtLink>
       <button
         class="entete__bouton"
@@ -34,13 +33,13 @@ const liens = [
 </template>
 
 <style>
-.entete { border-bottom: 1px solid var(--ab-couleur-bordure); background: var(--ab-couleur-fond); position: sticky; top: 0; z-index: 10; }
+.entete { border-bottom: var(--ab-epaisseur) solid var(--ab-couleur-texte); background: var(--ab-couleur-fond); position: sticky; top: 0; z-index: 10; }
 .entete__barre { display: flex; align-items: center; gap: var(--ab-espace-3); min-height: 4rem; flex-wrap: wrap; }
 .entete__marque { display: flex; align-items: center; gap: var(--ab-espace-2); font-weight: var(--ab-graisse-forte); text-decoration: none; margin-right: auto; }
 .entete__nav { display: flex; gap: var(--ab-espace-3); }
 .entete__nav a { text-decoration: none; color: var(--ab-couleur-texte-doux); padding: var(--ab-espace-1) 0; border-bottom: 2px solid transparent; }
 .entete__nav a:hover, .entete__nav a[aria-current='page'] { color: var(--ab-couleur-texte); border-bottom-color: currentColor; }
-.entete__bouton { display: none; font: inherit; background: none; border: 1px solid var(--ab-couleur-bordure); border-radius: var(--ab-rayon); padding: var(--ab-espace-1) var(--ab-espace-2); color: inherit; cursor: pointer; }
+.entete__bouton { display: none; font: inherit; background: none; border: var(--ab-epaisseur) solid var(--ab-couleur-texte); border-radius: var(--ab-rayon); padding: var(--ab-espace-1) var(--ab-espace-2); color: inherit; cursor: pointer; }
 @media (max-width: 40rem) {
   .entete__bouton { display: block; }
   .entete__nav { display: none; width: 100%; flex-direction: column; gap: 0; padding-bottom: var(--ab-espace-2); }

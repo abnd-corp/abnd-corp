@@ -36,6 +36,10 @@ const membres = [
         Nous l'avons raccourci en <strong>Abnd</strong>, et ajouté <strong>corp</strong>, pour corporation.
         Le « ab » du début n'est pas là par hasard : il nous place en tête des listes alphabétiques.
       </p>
+      <p>
+        Dans notre logo, <strong>AB▮ND</strong>, le E a laissé sa place au curseur du terminal : l'erreur a
+        disparu, le programme continue.
+      </p>
       <p>Nos projets sont sur <a href="https://github.com/abnd-corp">GitHub</a>.</p>
     </section>
   </main>

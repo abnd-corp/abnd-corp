@@ -8,10 +8,10 @@ const domaines = [
 ]
 
 const etapes = [
-  { titre: "On étudie l'existant", texte: 'Vos outils, vos habitudes, ce qui marche et ce qui bloque.' },
-  { titre: "On recueille l'information", texte: 'Auprès des personnes qui font le travail au quotidien.' },
-  { titre: 'On propose une solution adaptée', texte: 'La plus simple qui règle le problème, pas la plus spectaculaire.' },
-  { titre: 'Votre workflow tourne mieux', texte: 'Moins de temps perdu, moins d’erreurs : de l’argent gagné pour votre entreprise.' },
+  { titre: 'Audit', texte: "On étudie votre existant et on recueille l'information auprès de ceux qui font le travail au quotidien." },
+  { titre: 'Retour sur les manques', texte: 'On vous présente ce qui coince, ce qui coûte du temps et ce qui manque.' },
+  { titre: 'Proposition de solutions', texte: 'Des solutions adaptées, la plus simple qui règle le problème en premier.' },
+  { titre: 'Mise en place', texte: 'Si vous le souhaitez, on la réalise : moins de temps perdu, de l’argent gagné.' },
 ]
 </script>
 
@@ -52,5 +52,5 @@ const etapes = [
 .services__etapes li { display: flex; gap: var(--ab-espace-2); }
 .services__etapes h3 { margin: 0 0 var(--ab-espace-1); font-size: 1rem; }
 .services__etapes p { margin: 0; color: var(--ab-couleur-texte-doux); }
-.services__numero { flex: none; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; background: var(--ab-couleur-primaire); color: var(--ab-couleur-sur-primaire); font-weight: var(--ab-graisse-forte); }
+.services__numero { flex: none; width: 2rem; height: 2rem; display: grid; place-items: center; background: var(--ab-couleur-primaire); color: var(--ab-couleur-sur-primaire); font-weight: var(--ab-graisse-forte); }
 </style>

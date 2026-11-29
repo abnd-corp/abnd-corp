@@ -24,6 +24,6 @@ const blocs = [
 </template>
 
 <style>
-.accueil__bloc { text-decoration: none; display: block; transition: border-color var(--ab-duree); }
-.accueil__bloc:hover { border-color: var(--ab-couleur-texte); }
+.accueil__bloc { text-decoration: none; display: block; transition: transform var(--ab-duree), box-shadow var(--ab-duree); }
+.accueil__bloc:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--ab-couleur-texte); }
 </style>

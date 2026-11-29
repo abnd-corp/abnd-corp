@@ -6,7 +6,7 @@ const annee = new Date().getFullYear()
   <footer class="pied">
     <div class="conteneur pied__colonnes">
       <div>
-        <p class="pied__marque"><AbLogo :taille="28" /> Abnd-corp</p>
+        <p class="pied__marque"><AbLogo :hauteur="28" /></p>
         <p>Des services pour améliorer les workflows des entreprises et des particuliers.</p>
         <p>Saint-Étienne et ses alentours.</p>
       </div>
@@ -33,7 +33,7 @@ const annee = new Date().getFullYear()
 </template>
 
 <style>
-.pied { border-top: 1px solid var(--ab-couleur-bordure); background: var(--ab-couleur-surface); color: var(--ab-couleur-texte-doux); margin-top: var(--ab-espace-4); }
+.pied { border-top: var(--ab-epaisseur) solid var(--ab-couleur-texte); background: var(--ab-couleur-surface); color: var(--ab-couleur-texte-doux); margin-top: var(--ab-espace-4); }
 .pied__colonnes { display: grid; gap: var(--ab-espace-4); grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); padding-top: var(--ab-espace-4); padding-bottom: var(--ab-espace-3); }
 .pied__marque { display: flex; align-items: center; gap: var(--ab-espace-2); color: var(--ab-couleur-texte); font-weight: var(--ab-graisse-forte); }
 .pied h2 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ab-couleur-texte); }

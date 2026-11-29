@@ -4,8 +4,10 @@ const route = useRoute()
 watch(() => route.path, () => { ouvert.value = false })
 
 const liens = [
+  { vers: '/', texte: 'Accueil' },
   { vers: '/services', texte: 'Services' },
   { vers: '/equipe', texte: "L'équipe" },
+  { vers: '/nom', texte: 'Le nom' },
   { vers: '/contact', texte: 'Contact' },
 ]
 </script>

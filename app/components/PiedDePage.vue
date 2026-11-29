@@ -13,14 +13,17 @@ const annee = new Date().getFullYear()
       <nav aria-label="Plan du site">
         <h2>Le site</h2>
         <ul>
+          <li><NuxtLink to="/">Accueil</NuxtLink></li>
           <li><NuxtLink to="/services">Services</NuxtLink></li>
           <li><NuxtLink to="/equipe">L'équipe</NuxtLink></li>
+          <li><NuxtLink to="/nom">Le nom</NuxtLink></li>
           <li><NuxtLink to="/contact">Contact</NuxtLink></li>
         </ul>
       </nav>
       <div>
         <h2>Nous suivre</h2>
         <ul>
+          <li><a href="https://www.linkedin.com/company/abnd-corp">LinkedIn</a></li>
           <li><a href="https://github.com/abnd-corp">GitHub</a></li>
         </ul>
       </div>

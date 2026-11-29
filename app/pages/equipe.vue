@@ -26,26 +26,9 @@ const membres = [
       </section>
     </div>
 
-    <section class="equipe__nom">
-      <h2>Pourquoi « Abnd » ?</h2>
-      <p>
-        Sur les grands systèmes IBM, un programme qui s'arrête en erreur finit en <strong>ABEND</strong>, pour
-        <em>ABnormal END</em> : une fin anormale. Notre métier, c'est que vos workflows n'en connaissent plus.
-      </p>
-      <p>
-        Nous l'avons raccourci en <strong>Abnd</strong>, et ajouté <strong>corp</strong>, pour corporation.
-        Le « ab » du début n'est pas là par hasard : il nous place en tête des listes alphabétiques.
-      </p>
-      <p>
-        Dans notre logo, <strong>AB▮ND</strong>, le E a laissé sa place au curseur du terminal : l'erreur a
-        disparu, le programme continue.
-      </p>
-      <p>Nos projets sont sur <a href="https://github.com/abnd-corp">GitHub</a>.</p>
-    </section>
   </main>
 </template>
 
 <style>
-.equipe__nom { margin-top: var(--ab-espace-4); max-width: 40rem; }
 .equipe__liens { list-style: none; padding: 0; margin: 0; display: flex; gap: var(--ab-espace-3); }
 </style>

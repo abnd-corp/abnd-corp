@@ -1,7 +1,7 @@
 // Test du site : la génération statique a produit chaque page, complète.
 import { readFileSync } from 'node:fs'
 
-const pages = { '/': 'index.html', '/services': 'services/index.html', '/equipe': 'equipe/index.html', '/contact': 'contact/index.html', '/mentions-legales': 'mentions-legales/index.html' }
+const pages = { '/': 'index.html', '/services': 'services/index.html', '/equipe': 'equipe/index.html', '/nom': 'nom/index.html', '/contact': 'contact/index.html', '/mentions-legales': 'mentions-legales/index.html' }
 let erreurs = 0
 for (const [route, fichier] of Object.entries(pages)) {
   const html = readFileSync(`.output/public/${fichier}`, 'utf8')

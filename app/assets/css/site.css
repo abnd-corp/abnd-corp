@@ -1,0 +1,24 @@
+/* Mise en page du site. Les valeurs viennent des tokens (--ab-…) : rien en dur. */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: var(--ab-taille-texte) / 1.6 var(--ab-police);
+  background: var(--ab-couleur-fond);
+  color: var(--ab-couleur-texte);
+}
+a { color: inherit; }
+h1, h2, h3 { line-height: 1.2; }
+.conteneur { max-width: 64rem; margin: 0 auto; padding: 0 var(--ab-espace-3); }
+.page { padding-top: var(--ab-espace-4); padding-bottom: var(--ab-espace-4); min-height: 60vh; }
+.page > h1 { font-size: 2rem; margin: 0 0 var(--ab-espace-2); }
+.chapeau { color: var(--ab-couleur-texte-doux); font-size: 1.15rem; max-width: 40rem; }
+.grille { display: grid; gap: var(--ab-espace-3); grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: var(--ab-espace-4); }
+.carte {
+  background: var(--ab-couleur-fond);
+  border: var(--ab-epaisseur) solid var(--ab-couleur-texte);
+  border-radius: var(--ab-rayon);
+  padding: var(--ab-espace-3);
+  box-shadow: 6px 6px 0 var(--ab-couleur-texte);
+}
+.carte h2, .carte h3 { margin-top: 0; font-size: 1.15rem; }
+.a-completer { color: var(--ab-couleur-texte-doux); font-style: italic; }

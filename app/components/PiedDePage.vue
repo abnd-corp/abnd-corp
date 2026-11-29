@@ -6,7 +6,7 @@ const annee = new Date().getFullYear()
   <footer class="pied">
     <div class="conteneur pied__colonnes">
       <div>
-        <p class="pied__marque"><AbLogo :hauteur="28" /></p>
+        <p class="pied__marque"><AbLogo :hauteur="40" /></p>
         <p>Des services pour améliorer les workflows des entreprises et des particuliers.</p>
         <p>Saint-Étienne et ses alentours.</p>
       </div>

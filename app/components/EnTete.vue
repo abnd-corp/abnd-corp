@@ -14,7 +14,7 @@ const liens = [
   <header class="entete">
     <div class="conteneur entete__barre">
       <NuxtLink to="/" class="entete__marque">
-        <AbLogo :hauteur="34" />
+        <AbLogo :hauteur="44" />
       </NuxtLink>
       <button
         class="entete__bouton"

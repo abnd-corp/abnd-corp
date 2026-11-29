@@ -1,0 +1,23 @@
+# Déploiement d'un environnement du site sur le Pi, derrière Traefik (dépôt infra, réseau externe « web »).
+# La CD le copie sur le Pi et le lance avec :
+#   NOM      abnd-corp-recette ou abnd-corp-production
+#   IMAGE    l'image par digest (ghcr.io/abnd-corp/abnd-corp-site@sha256:…), jamais par tag
+#   DOMAINE  le domaine de l'environnement
+services:
+  site:
+    image: ${IMAGE:?}
+    container_name: ${NOM:?}
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    networks: [web]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.${NOM}.rule=Host(`${DOMAINE:?}`)
+      - traefik.http.routers.${NOM}.entrypoints=websecure
+      - traefik.http.routers.${NOM}.tls.certresolver=leresolver
+      - traefik.http.services.${NOM}.loadbalancer.server.port=8080
+
+networks:
+  web:
+    external: true

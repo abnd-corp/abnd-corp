@@ -1,0 +1,21 @@
+{
+  "name": "abnd-corp-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "lint": "nuxt typecheck",
+    "test": "nuxt generate && node scripts/verifier-site.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "packageManager": "pnpm@10.34.9",
+  "dependencies": {
+    "nuxt": "4.6.4",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vue-tsc": "^3.3.14"
+  }
+}

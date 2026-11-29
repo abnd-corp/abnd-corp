@@ -1,0 +1,3 @@
+*
+!.output/public
+!deploiement/nginx.conf

@@ -14,7 +14,6 @@ const annee = new Date().getFullYear()
         <h2>Le site</h2>
         <ul>
           <li><NuxtLink to="/services">Services</NuxtLink></li>
-          <li><NuxtLink to="/realisations">Réalisations</NuxtLink></li>
           <li><NuxtLink to="/equipe">L'équipe</NuxtLink></li>
           <li><NuxtLink to="/contact">Contact</NuxtLink></li>
         </ul>

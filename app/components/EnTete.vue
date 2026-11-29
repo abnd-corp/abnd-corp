@@ -5,7 +5,6 @@ watch(() => route.path, () => { ouvert.value = false })
 
 const liens = [
   { vers: '/services', texte: 'Services' },
-  { vers: '/realisations', texte: 'Réalisations' },
   { vers: '/equipe', texte: "L'équipe" },
   { vers: '/contact', texte: 'Contact' },
 ]

@@ -2,9 +2,9 @@
 useSeoMeta({ description: "Abnd-corp aide les entreprises et les particuliers de la région de Saint-Étienne à améliorer leurs workflows et à résoudre leurs problèmes informatiques." })
 
 const blocs = [
-  { vers: '/services', titre: 'Ce que nous faisons', texte: 'Automatiser, outiller, débloquer : nos services pour les entreprises et les particuliers.' },
-  { vers: '/realisations', titre: 'Ce que nous avons fait', texte: 'Quelques projets menés de bout en bout.' },
-  { vers: '/equipe', titre: 'Qui nous sommes', texte: "Deux associés stéphanois, et l'histoire de notre nom." },
+  { vers: '/services', titre: 'Ce que nous faisons', texte: 'Automatisation, applications web et lourdes, flux de données : pour les entreprises et les particuliers.' },
+  { vers: '/equipe', titre: 'Qui nous sommes', texte: "Deux profils stéphanois qui se complètent, et l'histoire de notre nom." },
+  { vers: '/contact', titre: 'Votre besoin', texte: 'Décrivez-nous ce qui coince : on étudie votre existant et on vous propose une solution.' },
 ]
 </script>
 

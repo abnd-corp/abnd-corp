@@ -1,20 +1,28 @@
 <script setup lang="ts">
-useSeoMeta({ title: "L'équipe", description: "Rudy et Hugo, les deux associés d'Abnd-corp, et l'origine du nom." })
+useSeoMeta({ title: "L'équipe", description: "Rudy et Hugo, les deux membres d'Abnd-corp : deux profils différents qui se complètent." })
 
+// Liens à renseigner : un lien vide n'est pas affiché.
 const membres = [
-  { nom: 'Rudy', role: 'À compléter' },
-  { nom: 'Hugo', role: 'À compléter' },
+  { nom: 'Rudy', profil: '', linkedin: '', github: '' },
+  { nom: 'Hugo', profil: '', linkedin: '', github: '' },
 ]
 </script>
 
 <template>
   <main class="conteneur page">
     <h1>L'équipe</h1>
-    <p class="chapeau">Nous sommes deux, basés à Saint-Étienne.</p>
+    <p class="chapeau">
+      Nous sommes deux, basés à Saint-Étienne. Deux profils différents, qui se complètent : c'est notre force.
+    </p>
     <div class="grille">
       <section v-for="membre in membres" :key="membre.nom" class="carte">
         <h2>{{ membre.nom }}</h2>
-        <p class="a-completer">{{ membre.role }}</p>
+        <p v-if="membre.profil">{{ membre.profil }}</p>
+        <p v-else class="a-completer">À compléter : son profil en deux ou trois lignes.</p>
+        <ul class="equipe__liens">
+          <li v-if="membre.linkedin"><a :href="membre.linkedin">LinkedIn</a></li>
+          <li v-if="membre.github"><a :href="membre.github">GitHub</a></li>
+        </ul>
       </section>
     </div>
 
@@ -28,10 +36,12 @@ const membres = [
         Nous l'avons raccourci en <strong>Abnd</strong>, et ajouté <strong>corp</strong>, pour corporation.
         Le « ab » du début n'est pas là par hasard : il nous place en tête des listes alphabétiques.
       </p>
+      <p>Nos projets sont sur <a href="https://github.com/abnd-corp">GitHub</a>.</p>
     </section>
   </main>
 </template>
 
 <style>
 .equipe__nom { margin-top: var(--ab-espace-4); max-width: 40rem; }
+.equipe__liens { list-style: none; padding: 0; margin: 0; display: flex; gap: var(--ab-espace-3); }
 </style>

@@ -3,7 +3,7 @@
 Le site vitrine d'Abnd-corp : des services pour améliorer les workflows des entreprises et des particuliers,
 à Saint-Étienne et ses alentours.
 
-Site statique Nuxt 4, une page par sujet : Accueil, Services, Réalisations, L'équipe, Contact, Mentions légales.
+Site statique Nuxt 4, une page par sujet : Accueil, Services, L'équipe, Contact, Mentions légales.
 
 ## Développer
 
